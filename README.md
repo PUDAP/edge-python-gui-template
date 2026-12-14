@@ -1,5 +1,17 @@
 # edge-python-gui-template
 
+> **Moved.** This template now lives in [PUDAP/puda `templates/edge/python-gui`](https://github.com/PUDAP/puda/tree/main/templates/edge/python-gui) and ships with each PUDA release, pinned to that release's Python SDK. Copy it from the release that matches your CLI:
+>
+> ```bash
+> V=$(puda --version | head -1)
+> mkdir -p edges/<machine_id>
+> curl -fsSL "https://github.com/PUDAP/puda/archive/refs/tags/v$V.tar.gz" \
+>   | tar -xz --strip-components=4 -C edges/<machine_id> "puda-$V/templates/edge/python-gui"
+> ```
+>
+> This repository is archived. It stays as the template for PUDA 0.1.x (CLI 0.1.x, Python SDK 0.0.x).
+
+
 A template for PUDA edge services that integrate **any desktop instrument software** into PUDA without a hardware SDK. Copy it once per machine, set the window name, and add that machine's commands. It runs on **Windows** and **Linux (X11)**.
 
 | Layer | Technology | Role |
